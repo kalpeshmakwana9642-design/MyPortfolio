@@ -1,0 +1,303 @@
+nav{
+    display:flex;/*flex is arrange items into horizontal*/
+    align-items: center;/*item ne vertically center ma batave*/
+    justify-content: space-between;/*left-right ma space aape*/
+    padding: 15px 40px;
+    background-color: purple;
+    color: white;
+}
+
+nav ul{
+    display:flex;
+    gap: 25px;/*take a gap btw links*/
+    list-style: none;/*removes bullets*/
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-size: 16px;
+    color: white;
+   
+}
+
+#skills ul{
+    display:flex;
+    gap: 30px;
+    list-style: none;
+}
+
+#skills img{
+    height: 50px;
+    width:50px;
+    object-fit: contain;
+}
+
+/* Home Section */
+
+#home{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 80px 50px;
+    background-color: #f3e8ff;
+    min-height: 400px;
+}
+
+#home h1{
+    font-size: 45px;
+    color: purple;
+}
+
+#home h2{
+    font-size: 28px;
+}
+
+#home p{
+    font-size: 18px;
+}
+
+/* Home Image */
+
+#home img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+#home a{
+    display: inline-block;
+    background-color: purple;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+/* About Section */
+
+#about{
+    padding: 30px 40px;
+    background-color: white;
+}
+
+#about h2{
+    font-size: 28px;
+    color: purple;
+    border-left: 5px solid purple;
+    padding-left: 12px;
+}
+
+#about p{
+    font-size: 17px;
+    line-height: 1.6;
+    color: #222;
+}
+
+/* Skills Section */
+
+#skills{
+    padding: 20px 40px;
+}
+
+#skills h2{
+    font-size: 28px;
+    color: purple;
+    border-left: 5px solid purple;
+    padding-left: 12px;
+}
+
+#skills li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f3e8ff;
+    padding: 12px;
+    border-radius: 25px;
+}
+
+/* Projects Section */
+
+#projects{
+    padding: 30px 40px;
+}
+
+#projects h2{
+    font-size: 28px;
+    color: purple;
+    border-left: 5px solid purple;
+    padding-left: 12px;
+}
+
+#projects div{
+    display: inline-block;
+    width: 27%;
+    min-height: 180px;
+    background-color: #f3e8ff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px;
+    vertical-align: top;
+}
+
+#projects h3{
+    color: purple;
+}
+
+#projects p{
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+#projects button{
+    background-color: purple;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Contact Section */
+
+#contact{
+    padding: 30px 40px;
+}
+
+#contact h2{
+    color: purple;
+    font-size: 28px;
+    border-left: 5px solid purple;
+    padding-left: 12px;
+}
+
+#contact input,
+#contact textarea{
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+#contact textarea{
+    height: 80px;
+}
+
+#contact button{
+    width: 93%;
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer{
+    background-color: #35256f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+}
+
+/* Projects Section */
+
+#projects{
+    padding: 30px 40px;
+}
+
+#projects h2{
+    font-size: 28px;
+    color: purple;
+    border-left: 5px solid purple;
+    padding-left: 12px;
+}
+
+#projects div{
+    display: inline-block;
+    width: 27%;
+    min-height: 180px;
+    background-color: #f3e8ff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px;
+    vertical-align: top;
+}
+
+#projects h3{
+    color: purple;
+}
+
+#projects p{
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+#projects button{
+    background-color: purple;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Contact Section */
+
+#contact{
+    padding: 30px 40px;
+}
+
+#contact h2{
+    color: purple;
+    font-size: 28px;
+    border-left: 5px solid purple;
+    padding-left: 12px;
+}
+
+#contact input,
+#contact textarea{
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+#contact textarea{
+    height: 80px;
+}
+
+#contact button{
+    width: 93%;
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer{
+    background-color: #35256f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+}
